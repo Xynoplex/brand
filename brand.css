@@ -1,0 +1,47 @@
+/* Xynoplex site typography and core palette. Import from the brand/ submodule. */
+@font-face {
+  font-family: "Source Serif";
+  src: url("fonts/source-serif-4-latin-standard-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif";
+  src: url("fonts/source-serif-4-latin-standard-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: #faf7f0;
+  --card: #fffdf8;
+  --ink: #202a30;
+  --text: #494c4b;
+  --muted: #6e6a62;
+  --accent: #b23f19;
+  --button: #b6421e;
+  --line: #ded7c9;
+  --border: #cbc3b6;
+  --shade: #49290c0a;
+  --serif: "Source Serif", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151d20;
+  --card: #202a2e;
+  --ink: #fcf4e4;
+  --text: #d0cec4;
+  --muted: #bab7ad;
+  --accent: #ff9b6f;
+  --line: #3e494b;
+  --border: #5c6666;
+  --shade: #0001;
+}
