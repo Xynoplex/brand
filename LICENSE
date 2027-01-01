@@ -1,5 +1,13 @@
-Copyright 2026–2027 Xynoplex
+Copyright 2026–2027 Adam Pingel. All rights reserved.
 
-The Xynoplex mark, logo, and generated brand artwork in this repository are
-proprietary and all rights reserved. Fonts in fonts/ retain the terms of their
-included SIL Open Font Licenses.
+The mark, logo, icons, and avatar belong to Xynoplex. No licence to use
+these materials is granted except for this limited permission: you may copy
+and distribute these assets only as incorporated into an official Xynoplex
+product, its website, its organization profile, or its installer, and may
+use them only as part of that product. Recipients may install, run, and
+display the assets only as part of the official product with which they are
+distributed. This permission does not allow standalone use or distribution,
+modification, or creation of derivative works.
+
+DM Sans and Source Serif 4 in fonts/ retain their separate SIL Open Font
+Licenses, version 1.1. See fonts/dm-sans-OFL.txt and fonts/source-serif-4-OFL.txt.
